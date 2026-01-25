@@ -58,7 +58,7 @@ cd OCR-nerual-network
 ### Compile
 
 ```bash
-gcc ann.c -o ann -lm
+gcc ann.c -o neural -lm
 ```
 
 > Compilation flags may vary depending on your system and project structure.
@@ -66,19 +66,21 @@ gcc ann.c -o ann -lm
 ### Run
 
 ```bash
-./ann
+./neural
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 OCR-nerual-network/
-├── *ann.c            # Neural network implementation
-├── README.md      # Project documentation
-├── LICENSE        # MIT license
+├── ann.c                     # Neural network implementation
+├── train-images-idx3-ubyte   # Image Dataset (MNIST)
+├── train-labels-idx1-ubyte   # Labels 
+├── README.md                 # Project documentation
+├── LICENSE                   # MIT license
 ```
 
-## 📈 Possible Improvements
+##  Possible Improvements
 
 * Accuracy and performance optimizations
 * Support for configurable network depth
